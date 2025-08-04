@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NewJeans Fan Page</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <div id="loader">
+  <span>🐰 Loading NewJeans Magic...</span>
+</div>
+  <header>
+    <h1>💗 NewJeans World 💗
+
+    </h1>
+    <nav>
+      <a href="#members">Members</a>
+      <a href="#music">Music</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="hero">
+    <div class="hero-text">
+      <h2>Welcome to the Bunnies' Paradise 🐰</h2>
+      <p>Your ultimate fan page for NewJeans!</p>
+    </div>
+  </section>
+
+  <section id="members" class="card-section">
+    <h2>🌟 Members</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="images/newjeans minji icons 'bubblegum' pics.jpeg" alt="Minji" />
+        <h3>Minji</h3>
+        <p>Leader & Vocalist</p>
+      </div>
+      <div class="card">
+        <img src="images/6db31ebc-6d74-43d3-af1e-0ab3570db028.jpeg" alt="Hanni" />
+        <h3>Hanni</h3>
+        <p>Vocalist & Dancer</p>
+      </div>
+      <div class="card">
+        <img src="images/81595eef-4a33-4d7d-b98e-7b6d3dae513a.jpeg" alt="Danielle" />
+        <h3>Danielle</h3>
+        <p>Vocalist & Visual</p>
+      </div>
+      <div class="card">
+        <img src="images/★Haerin★.jpeg" alt="Haerin" />
+        <h3>Haerin</h3>
+        <p>Vocalist & Rapper</p>
+      </div>
+      <div class="card">
+        <img src="images/newjeans nwjns hyein icon bubble gum.jpeg" alt="Hyein" />
+        <h3>Hyein</h3>
+        <p>Maknae & Model</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="music">
+    <h2>🎶 Latest Tracks</h2>
+    <div class="track-list">
+      <div class="track">🎧 Ditto</div>
+      <div class="track">🎧 Super Shy</div>
+      <div class="track">🎧 OMG</div>
+      <div class="track">🎧 Hype Boy</div>
+    </div>
+    <section id="music">
+  <h2>🎶 Watch "Ditto" by NewJeans</h2>
+  <iframe width="560" height="315" src="" 
+  frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+  allowfullscreen></iframe>
+</section>
+  </section>
+
+  <section id="gallery">
+    <h2>📸 Photo Gallery</h2>
+    <div class="gallery">
+      <img src="images/download (1).jpeg" alt="Gallery 1" />
+      <img src="images/download (2).jpeg" alt="Gallery 2" />
+      <img src="images/OT5 N°7.jpeg" alt="Gallery 3" />
+    </div>
+  </section>
+<section id="music">
+  <h2>🎶 Listen to NewJeans</h2>
+<audio id="player" controls>
+  <source src="songs/ditto.mp3" type="audio/mp3" />
+  Your browser does not support the audio element.
+  <source src="songs/NewJeans Hype Boy Lyrics (뉴진스 Hype Boy 가사) (Color Coded Lyrics).mp3" type="audio/mp3" />
+</audio>
+
+<p id="current-song">Now Playing: Ditto</p>
+
+<ul class="playlist">
+  <li onclick="playSong('Ditto', 'songs/ditto.mp3')">🎧 Ditto</li>
+  <li onclick="playSong('OMG', 'songs/omg.mp3')">🎧 OMG</li>
+  <li onclick="playSong('Hype Boy', 'songs/hypeboy.mp3')">🎧 Hype Boy</li>
+  <li onclick="playSong('Super Shy', 'songs/supershy.mp3')">🎧 Super Shy</li>
+</ul>
+<section id="contact">
+    <h2>💌 Contact Us</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message to NewJeans 💖" required></textarea>
+      <button type="submit">Send ✨</button>
+      <p id="form-message"></p>
+    </form>
+  </section>
+  <footer>
+    <p> made with love by Hiba</p>
